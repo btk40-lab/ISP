@@ -10,3 +10,10 @@ Fernando C. Santiago<sup>1</sup>, Ulises Balza<sup>2</sup><sup>,</sup><sup>3</su
 <sup>1</sup> Centro Austral de Investigaciones Científicas (CADIC-CONICET), Ushuaia, Argentina. 
 <sup>2</sup> Instituto de Ciencias Polares, Ambiente y Recursos Naturales, Universidad Nacional de Tierra del Fuego, Antártida e Islas del Atlántico Sur (UNTDF – ICPA), Ushuaia, Argentina.
 <sup>3</sup> Fundación Cóndor Andino Ecuador, Quito-Pichincha, Ecuador.
+
+## Publication
+Frontiers in Ecology and Evolution
+
+Research Topic "The Role of Keystone Herbivores in Shaping Argentine Ecosystems: A Case Study on Guanacos"
+
+DOI: https://doi.org/10.3389/fevo.2026.1952606
